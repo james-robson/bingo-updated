@@ -1,3 +1,7 @@
+.ticket-wrapper {
+  display: flex;
+}
+
 .number-wrapper {
   background-color: #ffdce5;
   padding: 10px;
